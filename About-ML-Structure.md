@@ -6,7 +6,7 @@ Go to
 
 2. AWS Key File  
 Go to  
-./api_server/new_user_credentials.xlsx. 
+./api_server/new_user_credentials.xlsx.  
 But this key will not required because we set up access range to public  
   
 3. ML flow  
